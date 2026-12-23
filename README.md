@@ -20,4 +20,4 @@ Then I gave each agent [one open research prompt](eval/novel_prompt.md). What wo
 ## qwen4-35BA3B-to-torch
 
 ### Result?
-
+<img width="1265" height="327" alt="refusal" src="https://github.com/user-attachments/assets/deef9ebf-7737-400b-b31f-803a43c03c9b" />
